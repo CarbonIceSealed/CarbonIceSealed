@@ -1,16 +1,14 @@
-## Hi there 👋
+## hey there :3 
 
-<!--
-**CarbonIceSealed/CarbonIceSealed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+making scripts that either do nothing or slightly decrease the quality of life of everyone living on this planet!
 
-Here are some ideas to get you started:
+### shenanigans
+ - C and python (I prioritize macOS and linux; if it doesn't work on windows, fork it :D)
+ - understanding more about the bare metal hardware that runs the aforementioned shenanigans
+ - gaming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### currently working on
+idfk 😭
+
+### reach me at
+carbon.ice.sealed@icloud.com
